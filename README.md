@@ -1,7 +1,7 @@
-Meu nome é Heráclito de Quadros Saldanha, também sou conhecido como Alvorada online, sou um desenvolvedor fullstack, bitcoiner maximalista, libertario e católico
+My name is Heráclito de Quadros Saldanha, also known online as Alvorada. I am a fullstack developer, Bitcoin maximalist, libertarian, and Catholic.
 
 
-### contato
+### Contact
 
 email: heraclito@mullpay.com
 
